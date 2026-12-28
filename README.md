@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.svg" alt="Logo del Agente de preautorización médica" width="160" />
+  <img src="https://raw.githubusercontent.com/juanmasvc-source/agente-preautorizacion-medica/main/assets/logo.svg" alt="Logo del Agente de preautorización médica" width="160" />
 </p>
 
 <h1 align="center">Agente de preautorización médica</h1>
@@ -9,7 +9,7 @@
 <p align="center">Reto de preselección del <b>HackIAthon de Viamática</b></p>
 
 <p align="center">
-  <img src="assets/flujo.png" alt="Flujo: formulario de Tally, registro en Notion, auditoría con Gemini y dictamen en Notion" width="860" />
+  <img src="https://raw.githubusercontent.com/juanmasvc-source/agente-preautorizacion-medica/main/assets/flujo.png" alt="Flujo: formulario de Tally, registro en Notion, auditoría con Gemini y dictamen en Notion" width="860" />
 </p>
 
 ## Para qué sirve
